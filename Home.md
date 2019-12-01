@@ -1,1 +1,1 @@
-Welcome to the NoName wiki!
+# Welcome to the NoName wiki!
